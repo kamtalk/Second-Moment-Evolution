@@ -9,4 +9,4 @@ Python reproduction scripts for simulations and figures in *Optics Communication
 ## Reproduction
 1. **Figures 1, 2, 4 and Table 3 (Caustic & Audit):**
    ```bash
-   python cawoptics2.py
+   python cawoptics.py
