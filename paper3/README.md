@@ -10,3 +10,9 @@ Python reproduction scripts for simulations and figures in *Optics Communication
 1. **Figures 1, 2, 4 and Table 3 (Caustic & Audit):**
    ```bash
    python cawoptics.py
+Figure 3 (High-NA Hyperbolic Metalens Suite):
+Bash
+python sim_optionA_metalens.py
+Independent Field-Level Angular-Spectrum Benchmark:
+Bash
+python ang_field_benchmark.py
