@@ -1,6 +1,6 @@
-# Second-Moment Evolution and Spatial Purity in Non-Paraxial and Aberrated Systems
+# Paper #3: Second-Moment Evolution and Spatial Purity in Non-Paraxial and Aberrated Systems
 
-Python reproduction suite for simulations and figures in *Optics Communications* (2026).
+Python reproduction scripts for simulations and figures in *Optics Communications* (2026).
 
 ## Requirements
 * Python 3.9+
@@ -12,7 +12,7 @@ First, navigate into the scripts directory:
 cd paper3
 ```
 
-1. **Figures 1, 2, 4 and Table 3 (Free-Space, Caustic Topology & Numerical Audit):**
+1. **Figures 1, 2, 4 and Table 3 (Caustic & Audit):**
    ```bash
    python cawoptics.py
    ```
